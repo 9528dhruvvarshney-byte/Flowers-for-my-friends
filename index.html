@@ -74,6 +74,21 @@
             opacity: 1;
             transform: translateX(-50%) translateY(0);
         }
+        #credit-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: rgba(255, 225, 240, 0.55);
+            font-size: 12px;
+            letter-spacing: 0.6px;
+            pointer-events: none;
+            user-select: none;
+            z-index: 10;
+        }
+        #credit-badge span {
+            color: rgba(245, 154, 185, 0.9);
+            font-weight: 500;
+        }
     </style>
     <!-- Three.js r128 + OrbitControls + Post-Processing Bloom -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -88,6 +103,7 @@
 <body>
     <div id="canvas-container"></div>
     <button id="replay-btn">Replay Bloom</button>
+    <div id="credit-badge">Made by <span>Dhruv Varshney</span></div>
     <div id="controls-hint">Drag to rotate • Pinch/Scroll to zoom • Tap falling petals</div>
     <div id="petal-toast"></div>
 
